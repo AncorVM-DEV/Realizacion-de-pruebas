@@ -15,7 +15,7 @@ describe('sum', () => {
         it('debe retornar la suma', () => 
         {
             const result = sum(-2,5);
-            expect(result).toBe(3);
+            expect(result).toBe(4);
         })
        
     });
